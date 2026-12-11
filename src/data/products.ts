@@ -1,3 +1,5 @@
+import { assetUrl } from "@/lib/asset-url";
+
 export interface Product {
   slug: string;
   name: string;
@@ -13,6 +15,11 @@ export interface Product {
     packaging: string;
   };
 }
+
+const contactForDetails = "Contact for details";
+const lenovoIdeaCentreAioDisplay = "27-inch QHD IPS multi-touch display";
+const lenovoIdeaCentreAioConfiguration =
+  `Intel Core i9-13900H; 32GB DDR5; 1TB PCIe NVMe SSD; ${lenovoIdeaCentreAioDisplay}; Intel Iris Xe Graphics; Windows 11 Pro.`;
 
 export const products: Product[] = [
   {
@@ -459,6 +466,137 @@ export const products: Product[] = [
     },
   },
 
+  {
+    slug: "lenovo-silver-all-in-one-desktop",
+    name: "Lenovo IdeaCentre AIO 27IRH9 Premium",
+    category: "Technology",
+    description: lenovoIdeaCentreAioConfiguration,
+    image: assetUrl("img%20products/1.1.webp"),
+    gallery: [
+      assetUrl("img%20products/1.1.webp"),
+      assetUrl("img%20products/1.2.webp"),
+      assetUrl("img%20products/1.3.jpg"),
+    ],
+    specs: {
+      material: contactForDetails,
+      size: lenovoIdeaCentreAioDisplay,
+      color: "Silver",
+      moq: contactForDetails,
+      packaging: contactForDetails,
+    },
+  },
+  {
+    slug: "dark-all-in-one-desktop",
+    name: "Lenovo IdeaCentre AIO 27IRH9 Advanced",
+    category: "Technology",
+    description: lenovoIdeaCentreAioConfiguration,
+    image: assetUrl("img%20products/2.1.jpg"),
+    gallery: [assetUrl("img%20products/2.1.jpg"), assetUrl("img%20products/2.2.jpg")],
+    specs: {
+      material: contactForDetails,
+      size: lenovoIdeaCentreAioDisplay,
+      color: "Dark gray",
+      moq: contactForDetails,
+      packaging: contactForDetails,
+    },
+  },
+  {
+    slug: "dual-screen-pos-terminal",
+    name: "VPOS Dual-Screen POS Terminal",
+    category: "Technology",
+    description:
+      "Countertop point-of-sale terminal with operator-facing and customer-facing displays.",
+    image: assetUrl("img%20products/3.1.jpg"),
+    gallery: [
+      assetUrl("img%20products/3.1.jpg"),
+      assetUrl("img%20products/3.2.png"),
+      assetUrl("img%20products/3.3.png"),
+      assetUrl("img%20products/3.4.png"),
+    ],
+    specs: {
+      material: contactForDetails,
+      size: contactForDetails,
+      color: "Light and dark finishes pictured",
+      moq: contactForDetails,
+      packaging: contactForDetails,
+    },
+  },
+  {
+    slug: "tablet-with-keyboard-and-mouse",
+    name: "Android Tablet with Keyboard, Mouse and Stylus",
+    category: "Technology",
+    description: "Blue Android tablet shown with a folio case, keyboard, mouse and stylus.",
+    image: assetUrl("img%20products/4.1.png"),
+    gallery: [assetUrl("img%20products/4.1.png"), assetUrl("img%20products/4.2.png")],
+    specs: {
+      material: contactForDetails,
+      size: contactForDetails,
+      color: "Blue",
+      moq: contactForDetails,
+      packaging: contactForDetails,
+    },
+  },
+  {
+    slug: "compact-rgb-mini-pc",
+    name: "EGLOBAL RGB Gaming Mini PC",
+    category: "Technology",
+    description: "Compact desktop PC with a vertical stand and an RGB-lit front panel.",
+    image: assetUrl("img%20products/5.1.png"),
+    gallery: [
+      assetUrl("img%20products/5.1.png"),
+      assetUrl("img%20products/5.2.jpg"),
+      assetUrl("img%20products/5.3.jpg"),
+      assetUrl("img%20products/5.4.jpg"),
+    ],
+    specs: {
+      material: contactForDetails,
+      size: contactForDetails,
+      color: "Dark gray",
+      moq: contactForDetails,
+      packaging: contactForDetails,
+    },
+  },
+  {
+    slug: "microsoft-surface-book-2-13-5",
+    name: "Microsoft Surface Book 2 13.5-inch (Core i7)",
+    category: "Technology",
+    description:
+      "Convertible laptop with Intel Core i7-8650U, 16 GB RAM, a 1 TB SSD, NVIDIA GeForce GTX 1050 graphics and a detachable 13.5-inch PixelSense display.",
+    image: assetUrl("img%20products/6.1.png"),
+    gallery: [
+      assetUrl("img%20products/6.1.png"),
+      assetUrl("img%20products/6.2.png"),
+      assetUrl("img%20products/6.3.png"),
+      assetUrl("img%20products/6.4.png"),
+    ],
+    specs: {
+      material: contactForDetails,
+      size: "13.5-inch display (3000 × 2000)",
+      color: "Silver",
+      moq: contactForDetails,
+      packaging: contactForDetails,
+    },
+  },
+  {
+    slug: "gaming-desktop-tower-32gb-1tb",
+    name: "Gaming Desktop PC (Core i9-14900HX, RTX 5060 Ti)",
+    category: "Technology",
+    description:
+      "Gaming desktop shown with an Intel Core i9-14900HX, NVIDIA GeForce RTX 5060 Ti with 16 GB GDDR7, 32 GB DDR5 RAM and a 1 TB NVMe SSD.",
+    image: assetUrl("img%20products/7.1.png"),
+    gallery: [
+      assetUrl("img%20products/7.1.png"),
+      assetUrl("img%20products/7.2.png"),
+      assetUrl("img%20products/7.3.png"),
+    ],
+    specs: {
+      material: contactForDetails,
+      size: contactForDetails,
+      color: "Black",
+      moq: contactForDetails,
+      packaging: contactForDetails,
+    },
+  },
 ];
 
 export const getProduct = (slug: string) => products.find((p) => p.slug === slug);
